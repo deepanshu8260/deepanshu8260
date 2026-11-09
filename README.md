@@ -1,6 +1,6 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Deepanshu%20Satpute&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Deepanshu Satpute" />
-  <a href="https://github.com/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning;Computer+Vision+%26+Reinforcement+Learning;Building+useful+things+with+AI" alt="Animated introduction" /></a>
+  <a href="https://github.com/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Software+Development;Agentic+AI+%26+Web3;AI%2FML+%26+Intelligent+Systems" alt="Animated introduction" /></a>
   <br />
   <b>B.Tech @ IIT Mandi · B.S. Data Science @ IIT Madras</b><br />
   <sub>Exchange student at Leibniz University Hannover, Germany</sub>
@@ -12,10 +12,10 @@
 
 ## 👋 A little about me
 
-I'm a student exploring the intersection of **AI, machine learning, and software engineering**. I enjoy turning research ideas into working systems—from video understanding and recommendation engines to decentralized applications.
+I'm a student and software developer interested in **agentic AI, Web3, and AI/ML**. I enjoy designing and building practical software—from video understanding and recommendation systems to decentralized applications.
 
 - 🔬 Incoming **Student Research Assistant (HiWi)** at Leibniz University Hannover, working toward research in LLM-assisted software engineering.
-- 🧠 Interested in **deep learning, reinforcement learning, computer vision, and LLMs**.
+- 🧠 Main interests: **agentic AI, software development, Web3, and AI/ML**.
 - 📍 Currently on semester exchange in **Hannover, Germany**.
 - 🧩 Solved **350+** problems on LeetCode.
 

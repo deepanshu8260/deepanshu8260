@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/deepanshu-satpute-20a957376"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=5eead4"></a>
-  <a href="https://leetcode.com/u/deepanshu_3286/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-300%2B%20solved-0d1117?style=flat-square&logo=leetcode&logoColor=5eead4"></a>
-  <img alt="Location" src="https://img.shields.io/badge/Hannover-Germany-0d1117?style=flat-square&logo=googlemaps&logoColor=5eead4">
+  <a href="https://www.linkedin.com/in/deepanshu-satpute-20a957376">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="https://leetcode.com/u/deepanshu_3286/">LeetCode</a> (300+ solved) &nbsp;&middot;&nbsp;
+  Hannover, Germany
 </p>
 
 ---

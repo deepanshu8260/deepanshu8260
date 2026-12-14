@@ -1,66 +1,49 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Deepanshu%20Satpute&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Deepanshu Satpute" />
-  <a href="https://github.com/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Software+Development;Agentic+AI+%26+Web3;AI%2FML+%26+Intelligent+Systems" alt="Animated introduction" /></a>
-  <br />
-  <b>B.Tech @ IIT Mandi · B.S. Data Science @ IIT Madras</b><br />
-  <sub>Exchange student at Leibniz University Hannover, Germany</sub>
-  <br /><br />
-  <a href="https://github.com/deepanshu8260"><img src="https://komarev.com/ghpvc/?username=deepanshu8260&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" /></a>
-</div>
+# Deepanshu Satpute
 
----
+Student and software developer. I build agentic AI systems, retrieval pipelines and deep learning models, and I care about measuring whether they actually work.
 
-## 👋 A little about me
+```console
+$ cat about.txt
+education   B.Tech, Materials Science & Engineering   IIT Mandi
+            B.S., Data Science                        IIT Madras
+            Exchange semester                         Leibniz Universität Hannover, Oct 2026 - Mar 2027
+location    Hannover, Germany
+now         Student Research Assistant (HiWi), Leibniz Universität Hannover, VSS
+            LLM-assisted software engineering, code integration, CI/CD
+interests   agentic AI, retrieval, video understanding, developer tooling
+```
 
-I'm a student and software developer interested in **agentic AI, Web3, and AI/ML**. I enjoy designing and building practical software—from video understanding and recommendation systems to decentralized applications.
+## Projects
 
-- 🔬 Incoming **Student Research Assistant (HiWi)** at Leibniz University Hannover, working toward research in LLM-assisted software engineering.
-- 🧠 Main interests: **agentic AI, software development, Web3, and AI/ML**.
-- 📍 Currently on semester exchange in **Hannover, Germany**.
-- 🧩 Solved **350+** problems on LeetCode.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**SciAgent**](https://github.com/deepanshu8260/SciAgent) | Research assistant over arXiv papers. The model picks its own tools in a hand-written loop (no agent framework), retrieves with BM25 + dense search and a cross-encoder rerank, checks claims with NLI, and declines to answer when the evidence is weak. | Python, FAISS, BGE, SQLite |
+| [**HieraOSG**](https://github.com/OrangeRocketeer/CS671-G14) | Extends a 350M-parameter HieraMamba backbone with object-aware cross-attention and shot-level contrastive learning for egocentric video temporal grounding on Ego4D-NLQ. R@1 +15.5%, R@5 +23.9% at IoU 0.5. | PyTorch, Mamba |
+| [**News recommender**](https://github.com/suhanee-gupta/narc_DL) | Personalised feed over 4,860+ articles in 24 categories: DistilBERT retrieval, BGE reranker, LinUCB contextual bandits, React frontend, FastAPI backend. | PyTorch, FastAPI, React |
+| **Hela PayStream** | Salary streaming dApp. Three Solidity contracts pay wages per second, with employer / HR / employee roles and MetaMask sign-in. Runs on the HeLa testnet. | Solidity, Ethers.js, React |
 
-## 🚀 Selected projects
+### How SciAgent answers a question
 
-### HieraOSG · Egocentric Video Temporal Grounding
-Extended a HieraMamba backbone with object-aware fusion and shot-level contrastive learning for the Ego4D-NLQ benchmark. The project reported **+15.5% R@1**, **+23.9% R@5**, and a **+12.3% overall benchmark score**.
+```text
+question
+  -> model chooses from 5 tools (retrieve, read figure, NLI check, corpus stats, search arXiv)
+  -> BM25 top-40 + BGE top-40 -> RRF -> cross-encoder rerank
+  -> relevance gate: weak chunks are withheld, so there is nothing weak to answer from
+  -> draft answer -> claims checked against cited passages -> answer with a citation per claim
+```
 
-`PyTorch` `Computer Vision` `Deep Learning` `Mamba`
+On its 6 held-out questions every citation resolved, every abstention was correct, and fact coverage was 1.00. That is a small set, and the repo's evaluation notes say so.
 
-### Hela PayStream · Decentralized Salary Streaming
-Built a salary-streaming dApp for continuous per-second wage distribution, with Solidity contracts, role-based access, and MetaMask integration.
+## Stack
 
-`Solidity` `React` `Ethers.js` `HeLa`
+| Area | Tools |
+| --- | --- |
+| Languages | Python, C++, Java, JavaScript, SQL |
+| ML | PyTorch, Hugging Face Transformers, OpenCV, FAISS |
+| Web | FastAPI, React, REST APIs |
+| Web3 | Solidity, Ethers.js, MetaMask |
+| Other | Git, VS Code, SOLIDWORKS |
 
-### Hyper-Personalized News Recommendation
-Created a news recommendation platform combining DistilBERT retrieval, BGE-Reranker, and LinUCB contextual bandits, with a React interface and FastAPI services.
+## Elsewhere
 
-`PyTorch` `Transformers` `FastAPI` `React` `Reinforcement Learning`
-
-## 🛠️ Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## 🎓 Education & highlights
-
-- **IIT Mandi** — B.Tech, Materials Science & Engineering · CGPA **8.51/10**
-- **IIT Madras** — B.S., Data Science · CGPA **8.2/10**
-- **Leibniz University Hannover** — Semester exchange, Winter 2026/27
-- 🏅 Finalist among **75+ teams** in the IIT Mandi iHub Multi-Modal AI Hackathon
-- 📚 Academic excellence: **97.8%** in CBSE Class X and **90.6%** in Class XII
-
----
-
-<div align="center">
-  <i>Curious by nature. Building one idea at a time.</i>
-</div>
+[LinkedIn](https://www.linkedin.com/in/deepanshu-satpute-20a957376) · [LeetCode](https://leetcode.com/u/deepanshu_3286/) (300+ problems solved)
